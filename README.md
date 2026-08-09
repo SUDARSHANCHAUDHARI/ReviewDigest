@@ -11,6 +11,13 @@
 
 Pulls recent App Store customer reviews via Apple's public RSS feed and prints a digest (rating, title, author, snippet). Play Store has no public feed — that side needs the Google Play Developer API (noted below). Stdlib only (urllib).
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="ReviewDigest screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
